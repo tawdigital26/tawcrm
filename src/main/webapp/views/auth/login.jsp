@@ -165,6 +165,43 @@ class="spinner-border spinner-border-sm d-none">
 
 </button>
 
+<a href="#" id="forgotLink" class="fgt d-block text-center mt-3">
+        Forgot Password?
+    </a>
+
+</form>
+
+
+<!-- Forgot Password Form -->
+<form id="forgotForm"
+      action="${pageContext.request.contextPath}/forgot-password"
+      method="post"
+      style="display:none;">
+
+    <div class="input-group-custom">
+        <i class="fa fa-user"></i>
+        <input type="text"
+               name="username"
+               placeholder="Username"
+               required>
+    </div>
+
+    <div class="input-group-custom">
+        <i class="fa fa-envelope"></i>
+        <input type="email"
+               name="email"
+               placeholder="Email Address"
+               required>
+    </div>
+
+    <button type="submit" class="login-btn">
+        <span>Reset Your Password</span>
+    </button>
+
+    <a href="#" id="backToLogin" class="fgt d-block text-center mt-3">
+        Back to Login
+    </a>
+
 </form>
 
 </div>

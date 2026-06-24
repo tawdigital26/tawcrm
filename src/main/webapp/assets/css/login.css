@@ -24,7 +24,7 @@ overflow:hidden;
 }
 
 .login-container{
-width:100%;
+width:70%;
 padding:20px;
 display:flex;
 justify-content:center;
@@ -32,7 +32,7 @@ justify-content:center;
 
 .glass-card{
 
-width:1000px;
+width:750px;
 min-height:550px;
 
 display:flex;
@@ -97,11 +97,17 @@ background:white;
 padding:50px;
 }
 
+
+
 .badge-box{
 
 display:inline-block;
 
-background:#198754;
+background:
+linear-gradient(
+45deg,
+#198754,
+#28a745);
 
 padding:10px 25px;
 
